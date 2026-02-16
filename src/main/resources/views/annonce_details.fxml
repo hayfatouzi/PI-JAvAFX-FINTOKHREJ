@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+
+<ScrollPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controllers.AnnonceDetailsController"
+            fitToWidth="true" pannable="true"
+            hbarPolicy="NEVER" vbarPolicy="AS_NEEDED"
+            styleClass="page">
+
+    <content>
+        <VBox spacing="14" styleClass="page">
+            <padding><Insets top="16" right="16" bottom="16" left="16"/></padding>
+
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <VBox spacing="4">
+                    <Label fx:id="lblTitre" text="Titre" styleClass="detailsTitle"/>
+                    <Label fx:id="lblDate" text="Date" styleClass="detailsBig"/>
+                </VBox>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Label fx:id="lblStatut" text="STATUT" styleClass="statusPill"/>
+            </HBox>
+
+            <VBox styleClass="card" spacing="12">
+                <padding><Insets top="16" right="16" bottom="16" left="16"/></padding>
+
+                <HBox spacing="14">
+                    <StackPane fx:id="imageBox" prefWidth="420" prefHeight="240" styleClass="imgBox">
+                        <ImageView fx:id="imgAnnonce" fitWidth="420" fitHeight="240" preserveRatio="false"/>
+                    </StackPane>
+
+                    <VBox spacing="10" HBox.hgrow="ALWAYS">
+                        <Label text="Informations" styleClass="sectionTitle"/>
+
+                        <GridPane hgap="12" vgap="10">
+                            <columnConstraints>
+                                <ColumnConstraints minWidth="140"/>
+                                <ColumnConstraints hgrow="ALWAYS"/>
+                            </columnConstraints>
+
+                            <Label text="Gouvernorat" styleClass="kvKey" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                            <Label fx:id="lblGov" text="—" styleClass="kvVal" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                            <Label text="Région" styleClass="kvKey" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                            <Label fx:id="lblRegion" text="—" styleClass="kvVal" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                            <Label text="Point" styleClass="kvKey" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                            <Label fx:id="lblPoint" text="—" styleClass="kvVal" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+                            <Label text="Type" styleClass="kvKey" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                            <Label fx:id="lblType" text="—" styleClass="kvVal" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+                            <Label text="Budget" styleClass="kvKey" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+                            <Label fx:id="lblBudget" text="—" styleClass="kvVal" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+                            <Label text="Places" styleClass="kvKey" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+                            <Label fx:id="lblPlaces" text="—" styleClass="kvVal" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+                        </GridPane>
+                    </VBox>
+                </HBox>
+
+                <VBox spacing="8">
+                    <Label text="Description" styleClass="sectionTitle"/>
+                    <Label fx:id="lblDesc" text="—" wrapText="true"/>
+                </VBox>
+            </VBox>
+
+            <VBox styleClass="card" spacing="10">
+                <padding><Insets top="16" right="16" bottom="16" left="16"/></padding>
+                <Label text="Questions (optionnel)" styleClass="sectionTitle"/>
+                <VBox fx:id="questionsBox" spacing="6"/>
+            </VBox>
+
+            <HBox spacing="10" alignment="CENTER_RIGHT">
+                <Button text="Supprimer" onAction="#onDelete" styleClass="btnDanger"/>
+                <Button text="Modifier" onAction="#onEdit" styleClass="btn"/>
+                <Button text="Fermer" onAction="#onClose" styleClass="btnPrimary"/>
+            </HBox>
+
+        </VBox>
+    </content>
+</ScrollPane>

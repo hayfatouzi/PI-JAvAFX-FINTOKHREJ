@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+
+<ScrollPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controllers.AnnonceFormController"
+            fitToWidth="true" pannable="true"
+            hbarPolicy="NEVER" vbarPolicy="AS_NEEDED"
+            styleClass="page">
+
+    <content>
+        <VBox spacing="14" styleClass="page">
+            <padding><Insets top="16" right="16" bottom="16" left="16"/></padding>
+
+            <VBox spacing="6">
+                <Label fx:id="lblTitle" text="Annonce" styleClass="title"/>
+                <Label text="Créer ou modifier une sortie avec un formulaire moderne." styleClass="hint"/>
+            </VBox>
+
+            <HBox spacing="14">
+                <!-- LEFT: FORM -->
+                <VBox spacing="12" styleClass="card" HBox.hgrow="ALWAYS">
+                    <padding><Insets top="16" right="16" bottom="16" left="16"/></padding>
+
+                    <Label text="Informations" styleClass="sectionTitle"/>
+
+                    <GridPane hgap="12" vgap="12">
+                        <columnConstraints>
+                            <ColumnConstraints percentWidth="50" hgrow="ALWAYS"/>
+                            <ColumnConstraints percentWidth="50" hgrow="ALWAYS"/>
+                        </columnConstraints>
+
+                        <VBox spacing="6" GridPane.rowIndex="0" GridPane.columnIndex="0">
+                            <Label text="Titre" styleClass="kvKey"/>
+                            <TextField fx:id="tfTitre" promptText="Ex: Sortie café..."/>
+                        </VBox>
+
+                        <VBox spacing="6" GridPane.rowIndex="0" GridPane.columnIndex="1">
+                            <Label text="Type activité" styleClass="kvKey"/>
+                            <TextField fx:id="tfType" promptText="Ex: Café, Cinéma..."/>
+                        </VBox>
+
+                        <VBox spacing="6" GridPane.rowIndex="1" GridPane.columnIndex="0">
+                            <Label text="Gouvernorat" styleClass="kvKey"/>
+                            <ComboBox fx:id="cbGouvernorat" promptText="Choisir un gouvernorat..."/>
+                        </VBox>
+
+                        <VBox spacing="6" GridPane.rowIndex="1" GridPane.columnIndex="1">
+                            <Label text="Région / Délégation" styleClass="kvKey"/>
+                            <ComboBox fx:id="cbRegion" promptText="Choisir une région..."/>
+                        </VBox>
+
+                        <VBox spacing="6" GridPane.rowIndex="2" GridPane.columnIndex="0">
+                            <Label text="Point de rencontre" styleClass="kvKey"/>
+                            <TextField fx:id="tfPointRencontre" promptText="Ex: Devant la mairie..."/>
+                        </VBox>
+
+                        <VBox spacing="6" GridPane.rowIndex="2" GridPane.columnIndex="1">
+                            <Label text="Places" styleClass="kvKey"/>
+                            <Spinner fx:id="spPlaces" editable="true"/>
+                        </VBox>
+
+                        <VBox spacing="6" GridPane.rowIndex="3" GridPane.columnIndex="0">
+                            <Label text="Date" styleClass="kvKey"/>
+                            <HBox spacing="10">
+                                <DatePicker fx:id="dpDate"/>
+                                <TextField fx:id="tfHeure" promptText="HH:mm" prefWidth="90"/>
+                            </HBox>
+                        </VBox>
+
+                        <VBox spacing="6" GridPane.rowIndex="3" GridPane.columnIndex="1">
+                            <Label text="Budget max (TND)" styleClass="kvKey"/>
+                            <HBox spacing="10">
+                                <Slider fx:id="slBudget" min="0" max="500" value="20" HBox.hgrow="ALWAYS"/>
+                                <TextField fx:id="tfBudget" promptText="20" prefWidth="90"/>
+                            </HBox>
+                        </VBox>
+
+                        <VBox spacing="6" GridPane.rowIndex="4" GridPane.columnIndex="0" GridPane.columnSpan="2">
+                            <Label text="Image (optionnel)" styleClass="kvKey"/>
+                            <HBox spacing="10">
+                                <TextField fx:id="tfImageUrl" promptText="URL générée..." editable="false" HBox.hgrow="ALWAYS"/>
+                                <Button text="Uploader" onAction="#onUploadImage" styleClass="btn"/>
+                                <Button text="Retirer" onAction="#onRemoveImage" styleClass="btnGhost"/>
+                            </HBox>
+                        </VBox>
+
+                        <VBox spacing="6" GridPane.rowIndex="5" GridPane.columnIndex="0" GridPane.columnSpan="2">
+                            <Label text="Description (optionnel)" styleClass="kvKey"/>
+                            <TextArea fx:id="taDescription" prefRowCount="3" promptText="Décris la sortie..."/>
+                        </VBox>
+
+                        <VBox spacing="6" GridPane.rowIndex="6" GridPane.columnIndex="0">
+                            <Label text="Statut" styleClass="kvKey"/>
+                            <ChoiceBox fx:id="cbStatut"/>
+                        </VBox>
+                    </GridPane>
+
+                    <TitledPane text="Questions (optionnel)" expanded="false">
+                        <content>
+                            <VBox spacing="10">
+                                <HBox spacing="10">
+                                    <Label text="Ajoute 0, 1 ou plusieurs questions." styleClass="hint"/>
+                                    <Region HBox.hgrow="ALWAYS"/>
+                                    <Button text="+ Ajouter" onAction="#onAddQuestion" styleClass="btn"/>
+                                </HBox>
+                                <VBox fx:id="questionsBox" spacing="8"/>
+                            </VBox>
+                        </content>
+                    </TitledPane>
+
+                    <HBox spacing="10" alignment="CENTER_RIGHT">
+                        <Button text="Annuler" onAction="#onCancel" styleClass="btnGhost"/>
+                        <Button fx:id="btnSave" text="Enregistrer" onAction="#onSave" styleClass="btnPrimary"/>
+                    </HBox>
+                </VBox>
+
+                <!-- RIGHT: PREVIEW -->
+                <VBox spacing="12" styleClass="card" prefWidth="360">
+                    <padding><Insets top="16" right="16" bottom="16" left="16"/></padding>
+
+                    <Label text="Aperçu" styleClass="sectionTitle"/>
+
+                    <StackPane prefHeight="220" styleClass="imgBox">
+                        <ImageView fx:id="imgPreview" fitWidth="320" fitHeight="220" preserveRatio="false"/>
+                    </StackPane>
+
+                    <Label fx:id="lblPrevTitle" text="—" styleClass="cardTitle"/>
+                    <Label fx:id="lblPrevWhere" text="—" styleClass="hint"/>
+                    <Label fx:id="lblPrevWhen" text="—" styleClass="hint"/>
+                    <Label fx:id="lblPrevMeta" text="—" styleClass="hint"/>
+                </VBox>
+            </HBox>
+        </VBox>
+    </content>
+</ScrollPane>

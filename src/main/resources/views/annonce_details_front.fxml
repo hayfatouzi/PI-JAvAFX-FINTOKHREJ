@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controllers.AnnonceDetailsFrontController"
+            styleClass="page">
+
+    <top>
+        <VBox spacing="10">
+            <padding>
+                <Insets top="18" right="18" bottom="10" left="18"/>
+            </padding>
+
+            <HBox alignment="CENTER_LEFT">
+                <VBox spacing="6">
+                    <Label fx:id="lblTitre" text="Titre" styleClass="pageTitle"/>
+                    <Label fx:id="lblDate" text="—" styleClass="hint"/>
+                </VBox>
+
+                <Region HBox.hgrow="ALWAYS"/>
+
+                <Label fx:id="lblStatut" text="OUVERTE" styleClass="statusPill statusOpen"/>
+            </HBox>
+        </VBox>
+    </top>
+
+    <center>
+        <ScrollPane fitToWidth="true" vbarPolicy="AS_NEEDED" hbarPolicy="NEVER">
+            <content>
+                <VBox spacing="14">
+                    <padding>
+                        <Insets top="8" right="18" bottom="18" left="18"/>
+                    </padding>
+
+                    <!-- CARD: Image + Infos -->
+                    <VBox spacing="12" styleClass="card">
+                        <padding>
+                            <Insets top="14" right="14" bottom="14" left="14"/>
+                        </padding>
+
+                        <HBox spacing="16">
+                            <StackPane fx:id="imageBox">
+                                <ImageView fx:id="imgAnnonce" fitWidth="520" fitHeight="280" preserveRatio="false" smooth="true"/>
+                            </StackPane>
+
+                            <VBox spacing="10">
+                                <Label text="Informations" styleClass="sectionTitle"/>
+
+                                <VBox spacing="8">
+                                    <HBox spacing="10">
+                                        <Label text="Gouvernorat" minWidth="120" styleClass="hint"/>
+                                        <Label fx:id="lblGov" text="—"/>
+                                    </HBox>
+
+                                    <HBox spacing="10">
+                                        <Label text="Région" minWidth="120" styleClass="hint"/>
+                                        <Label fx:id="lblRegion" text="—"/>
+                                    </HBox>
+
+                                    <HBox spacing="10">
+                                        <Label text="Point" minWidth="120" styleClass="hint"/>
+                                        <Label fx:id="lblPoint" text="—"/>
+                                    </HBox>
+
+                                    <HBox spacing="10">
+                                        <Label text="Type" minWidth="120" styleClass="hint"/>
+                                        <Label fx:id="lblType" text="—"/>
+                                    </HBox>
+
+                                    <HBox spacing="10">
+                                        <Label text="Budget" minWidth="120" styleClass="hint"/>
+                                        <Label fx:id="lblBudget" text="—"/>
+                                    </HBox>
+
+                                    <HBox spacing="10">
+                                        <Label text="Places restantes" minWidth="120" styleClass="hint"/>
+                                        <Label fx:id="lblPlaces" text="—"/>
+                                    </HBox>
+                                </VBox>
+                            </VBox>
+                        </HBox>
+
+                        <VBox spacing="6">
+                            <Label text="Description" styleClass="sectionTitle"/>
+                            <Label fx:id="lblDesc" text="Aucune description." wrapText="true"/>
+                        </VBox>
+                    </VBox>
+
+                    <!-- CARD: Questions -->
+                    <VBox spacing="10" styleClass="card">
+                        <padding>
+                            <Insets top="14" right="14" bottom="14" left="14"/>
+                        </padding>
+
+                        <Label text="Questions (optionnel)" styleClass="sectionTitle"/>
+                        <VBox fx:id="questionsBox" spacing="8"/>
+                    </VBox>
+
+                    <!-- CARD: Ma demande de participation (CACHÉE pour le créateur) -->
+                    <VBox fx:id="boxMyParticipation" spacing="10" styleClass="card">
+                        <padding>
+                            <Insets top="14" right="14" bottom="14" left="14"/>
+                        </padding>
+
+                        <Label text="Ma demande de participation" styleClass="sectionTitle"/>
+                        <Label fx:id="lblMyParticipationInfo" text="" styleClass="hint"/>
+
+                        <HBox spacing="10">
+                            <Button fx:id="btnParticiper" text="Participer" onAction="#onParticiper" styleClass="btnPrimary"/>
+                            <Button fx:id="btnModifierParticipation" text="Modifier" onAction="#onModifierParticipation" styleClass="btnPrimary"/>
+                            <Button fx:id="btnSupprimerParticipation" text="Supprimer" onAction="#onSupprimerParticipation" styleClass="btnDanger"/>
+                        </HBox>
+                    </VBox>
+
+                    <!-- CARD: Demandes reçues (créateur) -->
+                    <VBox fx:id="boxDemandesRecues" spacing="10" styleClass="card">
+                        <padding>
+                            <Insets top="14" right="14" bottom="14" left="14"/>
+                        </padding>
+
+                        <Label text="Demandes reçues (créateur)" styleClass="sectionTitle"/>
+                        <Label fx:id="lblDemandesEmpty" text="Aucune demande." styleClass="hint"/>
+
+                        <VBox fx:id="listDemandesRecues" spacing="10"/>
+                    </VBox>
+
+                    <HBox spacing="10">
+                        <Region HBox.hgrow="ALWAYS"/>
+                        <Button text="Fermer" onAction="#onClose" styleClass="btnGhost"/>
+                    </HBox>
+
+                </VBox>
+            </content>
+        </ScrollPane>
+    </center>
+
+</BorderPane>

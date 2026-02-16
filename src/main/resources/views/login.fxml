@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controllers.LoginController"
+            styleClass="page">
+
+    <children>
+        <VBox spacing="14" layoutX="60" layoutY="40" prefWidth="400" styleClass="card">
+            <padding>
+                <Insets top="18" right="18" bottom="18" left="18"/>
+            </padding>
+
+            <Label text="Connexion" styleClass="title"/>
+            <Label text="Admin → Backoffice | Utilisateur → Front" styleClass="hint"/>
+
+            <TextField fx:id="tfEmail" promptText="Email" />
+            <PasswordField fx:id="pfPassword" promptText="Mot de passe" />
+
+            <Label fx:id="lblError" text="" textFill="#b01e1e" visible="false"/>
+
+            <Button text="Se connecter" onAction="#onLogin" styleClass="btnPrimary" maxWidth="Infinity"/>
+
+            <Label text="Astuce: dans la table user, role = admin ouvre le backoffice."
+                   styleClass="hint" wrapText="true"/>
+        </VBox>
+    </children>
+
+</AnchorPane>

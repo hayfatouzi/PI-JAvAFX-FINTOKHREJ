@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+
+<HBox xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="controllers.ListeAnnoncesController"
+      styleClass="page">
+
+    <!-- SIDEBAR (plein hauteur) -->
+    <VBox styleClass="sidebar" spacing="18" HBox.hgrow="NEVER">
+
+        <VBox styleClass="appBadge">
+            <HBox spacing="12" alignment="CENTER_LEFT">
+
+                <!-- LOGO -->
+                <StackPane prefWidth="60" prefHeight="60" styleClass="logoCircle">
+                    <ImageView fitWidth="48" fitHeight="48" preserveRatio="true" smooth="true">
+                        <image>
+                            <Image url="@/images/logo.png"/>
+                        </image>
+                    </ImageView>
+                </StackPane>
+
+                <VBox spacing="2">
+                    <Label text="Fin Tokhroj" styleClass="appName"/>
+                    <Label text="Votre Guide Social" styleClass="appSub"/>
+                </VBox>
+            </HBox>
+        </VBox>
+
+        <Label text="MENU" styleClass="menuLabel"/>
+
+        <VBox spacing="12">
+            <Button text="Dashboard" maxWidth="Infinity" styleClass="navBtn"/>
+            <Button text="Sorties" maxWidth="Infinity" styleClass="navBtnActive"/>
+            <Button text="Lieux" maxWidth="Infinity" styleClass="navBtn"/>
+            <Button text="Offres" maxWidth="Infinity" styleClass="navBtn"/>
+            <Button text="Événements" maxWidth="Infinity" styleClass="navBtn"/>
+        </VBox>
+
+        <Region VBox.vgrow="ALWAYS"/>
+
+        <Label text="© Fin Tokhroj - JavaFX" styleClass="sidebarFooter"/>
+    </VBox>
+
+    <!-- CONTENU A DROITE -->
+    <BorderPane HBox.hgrow="ALWAYS" styleClass="contentArea">
+
+        <!-- HEADER + STATS -->
+        <top>
+            <VBox spacing="12">
+                <padding>
+                    <Insets top="18" right="18" bottom="12" left="18"/>
+                </padding>
+
+                <HBox spacing="14" alignment="CENTER_LEFT">
+                    <VBox spacing="4">
+                        <Label text="Gestion des Sorties" styleClass="pageTitle"/>
+                        <Label text="Clique sur une annonce pour voir les détails." styleClass="hint"/>
+                    </VBox>
+
+                    <Region HBox.hgrow="ALWAYS"/>
+
+                    <TextField fx:id="tfSearch"
+                               promptText="Rechercher (titre / gouvernorat / région / type / statut)..."
+                               onKeyReleased="#onSearch"
+                               styleClass="searchField"/>
+
+                    <Button text="Rechercher" onAction="#onSearch" styleClass="btn"/>
+                    <Button text="Ajouter" onAction="#onAjouter" styleClass="btnPrimary"/>
+                    <Button text="Déconnexion" onAction="#onLogout" styleClass="btnGhost"/>
+                </HBox>
+
+                <HBox spacing="14">
+                    <VBox styleClass="statCard" spacing="6">
+                        <Label text="Total sorties" styleClass="statTitle"/>
+                        <Label fx:id="lblTotal" text="0" styleClass="statValue"/>
+                        <Label text="Nombre total d'annonces" styleClass="statHint"/>
+                    </VBox>
+
+                    <VBox styleClass="statCard" spacing="6">
+                        <Label text="Statut OUVERTES" styleClass="statTitle"/>
+                        <Label fx:id="lblOpen" text="0" styleClass="statValue"/>
+                        <Label text="Annonces actuellement ouvertes" styleClass="statHint"/>
+                    </VBox>
+
+                    <VBox styleClass="statCard" spacing="6">
+                        <Label text="Prochaine sortie" styleClass="statTitle"/>
+                        <Label fx:id="lblNextDate" text="—" styleClass="statValueSmall"/>
+                        <Label text="Date la plus proche (future)" styleClass="statHint"/>
+                    </VBox>
+                </HBox>
+            </VBox>
+        </top>
+
+        <!-- LISTE HORIZONTALE -->
+        <center>
+            <VBox spacing="10">
+                <padding>
+                    <Insets top="8" right="18" bottom="18" left="18"/>
+                </padding>
+
+                <ScrollPane fx:id="spCards"
+                            fitToHeight="true"
+                            fitToWidth="false"
+                            pannable="true"
+                            hbarPolicy="AS_NEEDED"
+                            vbarPolicy="NEVER"
+                            styleClass="cardsScroll">
+                    <content>
+                        <HBox fx:id="cardsContainer" spacing="14">
+                            <padding>
+                                <Insets top="10" right="10" bottom="10" left="10"/>
+                            </padding>
+                        </HBox>
+                    </content>
+                </ScrollPane>
+            </VBox>
+        </center>
+
+    </BorderPane>
+</HBox>

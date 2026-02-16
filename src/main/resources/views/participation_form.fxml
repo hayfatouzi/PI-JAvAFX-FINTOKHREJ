@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controllers.ParticipationFormController"
+            styleClass="page">
+
+    <top>
+        <VBox spacing="10">
+            <padding>
+                <Insets top="18" right="18" bottom="12" left="18"/>
+            </padding>
+
+            <Label fx:id="lblTitreAnnonce" text="Participation" styleClass="pageTitle"/>
+            <Label fx:id="lblInfo" text="" styleClass="hint"/>
+        </VBox>
+    </top>
+
+    <center>
+        <ScrollPane fitToWidth="true" vbarPolicy="AS_NEEDED" hbarPolicy="NEVER">
+            <content>
+                <VBox spacing="14">
+                    <padding>
+                        <Insets top="8" right="18" bottom="18" left="18"/>
+                    </padding>
+
+                    <VBox spacing="10" styleClass="card">
+                        <padding>
+                            <Insets top="14" right="14" bottom="14" left="14"/>
+                        </padding>
+
+                        <Label text="Contact" styleClass="sectionTitle"/>
+
+                        <HBox spacing="10">
+                            <Label text="Moyen:" minWidth="110"/>
+                            <ChoiceBox fx:id="cbContactPrefer"/>
+                        </HBox>
+
+                        <HBox spacing="10">
+                            <Label text="Email:" minWidth="110"/>
+                            <TextField fx:id="tfEmail" promptText="email"/>
+                        </HBox>
+
+                        <HBox spacing="10">
+                            <Label text="Téléphone:" minWidth="110"/>
+                            <TextField fx:id="tfTelephone" promptText="numéro"/>
+                        </HBox>
+
+                        <Label text="Commentaire (optionnel)" styleClass="sectionTitle"/>
+                        <TextArea fx:id="taCommentaire" promptText="Message..." prefRowCount="3"/>
+                    </VBox>
+
+                    <VBox spacing="10" styleClass="card">
+                        <padding>
+                            <Insets top="14" right="14" bottom="14" left="14"/>
+                        </padding>
+
+                        <Label text="Questions" styleClass="sectionTitle"/>
+                        <VBox fx:id="boxQuestions" spacing="12"/>
+                    </VBox>
+
+                    <HBox spacing="10">
+                        <Button text="Annuler" onAction="#onCancel" styleClass="btnGhost"/>
+                        <Region HBox.hgrow="ALWAYS"/>
+                        <Button fx:id="btnSupprimer" text="Supprimer ma demande" onAction="#onSupprimer" styleClass="btnDanger"/>
+                        <Button text="Enregistrer" onAction="#onSave" styleClass="btnPrimary"/>
+                    </HBox>
+
+                </VBox>
+            </content>
+        </ScrollPane>
+    </center>
+
+</BorderPane>

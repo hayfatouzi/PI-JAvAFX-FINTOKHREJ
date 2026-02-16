@@ -1,0 +1,387 @@
+{
+  "version": "1.0",
+  "source": "youssef-of-web/state-municipality-tunisia",
+  "data": [
+    {
+      "gouvernorat": "Ariana",
+      "regions": [
+        "Ariana Ville",
+        "Sidi Thabet",
+        "La Soukra",
+        "Kalaat Landlous",
+        "Raoued",
+        "Mnihla",
+        "Ettadhamen"
+      ]
+    },
+    {
+      "gouvernorat": "Béja",
+      "regions": [
+        "Testour",
+        "Teboursouk",
+        "Beja Nord",
+        "Mejez El Bab",
+        "Nefza",
+        "Beja Sud",
+        "Thibar",
+        "Amdoun",
+        "Goubellat"
+      ]
+    },
+    {
+      "gouvernorat": "Ben Arous",
+      "regions": [
+        "Fouchana",
+        "Hammam Lif",
+        "El Mourouj",
+        "Bou Mhel El Bassatine",
+        "Rades",
+        "Mohamadia",
+        "Megrine",
+        "Nouvelle Medina",
+        "Hammam Chatt",
+        "Mornag",
+        "Ezzahra",
+        "Ben Arous"
+      ]
+    },
+    {
+      "gouvernorat": "Bizerte",
+      "regions": [
+        "Menzel Jemil",
+        "Bizerte Sud",
+        "Sejnane",
+        "Ghar El Melh",
+        "Menzel Bourguiba",
+        "Ras Jebel",
+        "Ghezala",
+        "Joumine",
+        "Utique",
+        "Bizerte Nord",
+        "El Alia",
+        "Mateur",
+        "Jarzouna",
+        "Tinja"
+      ]
+    },
+    {
+      "gouvernorat": "Gabès",
+      "regions": [
+        "Gabes Sud",
+        "Matmata",
+        "Mareth",
+        "El Hamma",
+        "Nouvelle Matmata",
+        "Gabes Medina",
+        "Gabes Ouest",
+        "El Metouia",
+        "Ghannouche",
+        "Menzel Habib"
+      ]
+    },
+    {
+      "gouvernorat": "Gafsa",
+      "regions": [
+        "Belkhir",
+        "Gafsa Nord",
+        "Sned",
+        "Redeyef",
+        "Gafsa Sud",
+        "El Guettar",
+        "El Ksar",
+        "Moulares",
+        "El Mdhilla",
+        "Metlaoui",
+        "Sidi Aich"
+      ]
+    },
+    {
+      "gouvernorat": "Jendouba",
+      "regions": [
+        "Balta Bou Aouene",
+        "Fernana",
+        "Jendouba Nord",
+        "Ain Draham",
+        "Tabarka",
+        "Jendouba",
+        "Bou Salem",
+        "Oued Mliz",
+        "Ghardimaou"
+      ]
+    },
+    {
+      "gouvernorat": "Kairouan",
+      "regions": [
+        "Chebika",
+        "El Ala",
+        "Oueslatia",
+        "Hajeb El Ayoun",
+        "Sbikha",
+        "Bou Hajla",
+        "Kairouan Nord",
+        "Haffouz",
+        "Kairouan Sud",
+        "Nasrallah",
+        "Cherarda"
+      ]
+    },
+    {
+      "gouvernorat": "Kasserine",
+      "regions": [
+        "Sbeitla",
+        "Foussana",
+        "Kasserine Nord",
+        "Haidra",
+        "Thala",
+        "Sbiba",
+        "Feriana",
+        "Mejel Bel Abbes",
+        "Kasserine Sud",
+        "El Ayoun",
+        "Ezzouhour (Kasserine)",
+        "Jediliane",
+        "Hassi El Frid"
+      ]
+    },
+    {
+      "gouvernorat": "Kébili",
+      "regions": [
+        "Souk El Ahad",
+        "Kebili Sud",
+        "Kebili Nord",
+        "Douz",
+        "El Faouar"
+      ]
+    },
+    {
+      "gouvernorat": "Le Kef",
+      "regions": [
+        "Tajerouine",
+        "Dahmani",
+        "Le Kef Est",
+        "Sakiet Sidi Youssef",
+        "Le Sers",
+        "Nebeur",
+        "Touiref",
+        "El Ksour",
+        "Kalaa El Khasba",
+        "Kalaat Sinane",
+        "Jerissa",
+        "Le Kef Ouest"
+      ]
+    },
+    {
+      "gouvernorat": "Mahdia",
+      "regions": [
+        "Mahdia",
+        "Chorbane",
+        "El Jem",
+        "La Chebba",
+        "Bou Merdes",
+        "Ksour Essaf",
+        "Sidi Alouene",
+        "Hbira",
+        "Melloulech",
+        "Souassi",
+        "Ouled Chamakh"
+      ]
+    },
+    {
+      "gouvernorat": "Manouba",
+      "regions": [
+        "Tebourba",
+        "Jedaida",
+        "Mornaguia",
+        "Borj El Amri",
+        "El Battan",
+        "Oued Ellil",
+        "Douar Hicher",
+        "Mannouba"
+      ]
+    },
+    {
+      "gouvernorat": "Médenine",
+      "regions": [
+        "Houmet Essouk",
+        "Beni Khedache",
+        "Ajim",
+        "Ben Guerdane",
+        "Zarzis",
+        "Medenine Nord",
+        "Midoun",
+        "Sidi Makhlouf",
+        "Medenine Sud"
+      ]
+    },
+    {
+      "gouvernorat": "Monastir",
+      "regions": [
+        "Monastir",
+        "Sahline",
+        "Ksibet El Mediouni",
+        "Jemmal",
+        "Beni Hassen",
+        "Sayada Lamta Bou Hajar",
+        "Teboulba",
+        "Ksar Helal",
+        "Bembla",
+        "Zeramdine",
+        "Moknine",
+        "Ouerdanine",
+        "Bekalta"
+      ]
+    },
+    {
+      "gouvernorat": "Nabeul",
+      "regions": [
+        "Beni Khiar",
+        "Takelsa",
+        "El Mida",
+        "Menzel Bouzelfa",
+        "Kelibia",
+        "Hammamet",
+        "Bou Argoub",
+        "Korba",
+        "Menzel Temime",
+        "Nabeul",
+        "El Haouaria",
+        "Hammam El Ghezaz",
+        "Soliman",
+        "Grombalia",
+        "Dar Chaabane Elfehri",
+        "Beni Khalled"
+      ]
+    },
+    {
+      "gouvernorat": "Sfax",
+      "regions": [
+        "Agareb",
+        "El Hencha",
+        "Sfax Est",
+        "Sfax Sud",
+        "Mahras",
+        "Sfax Ville",
+        "El Amra",
+        "Bir Ali Ben Khelifa",
+        "Kerkenah",
+        "Sakiet Eddaier",
+        "Jebeniana",
+        "Sakiet Ezzit",
+        "Menzel Chaker",
+        "Esskhira",
+        "Ghraiba"
+      ]
+    },
+    {
+      "gouvernorat": "Sidi Bouzid",
+      "regions": [
+        "Menzel Bouzaiene",
+        "Sidi Bouzid Ouest",
+        "Ben Oun",
+        "Sidi Bouzid Est",
+        "Ouled Haffouz",
+        "Regueb",
+        "Maknassy",
+        "Jilma",
+        "Souk Jedid",
+        "Mezzouna",
+        "Bir El Haffey",
+        "Cebbala"
+      ]
+    },
+    {
+      "gouvernorat": "Siliana",
+      "regions": [
+        "Makthar",
+        "Bou Arada",
+        "Sidi Bou Rouis",
+        "Kesra",
+        "Bargou",
+        "El Aroussa",
+        "Le Krib",
+        "Siliana Nord",
+        "Siliana Sud",
+        "Rohia",
+        "Gaafour"
+      ]
+    },
+    {
+      "gouvernorat": "Sousse",
+      "regions": [
+        "Sidi El Heni",
+        "Sousse Jaouhara",
+        "Bou Ficha",
+        "Sousse Ville",
+        "Enfidha",
+        "Kalaa El Kebira",
+        "Hammam Sousse",
+        "Hergla",
+        "Msaken",
+        "Sousse Riadh",
+        "Kondar",
+        "Sidi Bou Ali",
+        "Kalaa Essghira",
+        "Akouda"
+      ]
+    },
+    {
+      "gouvernorat": "Tataouine",
+      "regions": [
+        "Tataouine Sud",
+        "Smar",
+        "Bir Lahmar",
+        "Ghomrassen",
+        "Tataouine Nord",
+        "Remada",
+        "Dhehiba"
+      ]
+    },
+    {
+      "gouvernorat": "Tozeur",
+      "regions": [
+        "Degueche",
+        "Tozeur",
+        "Tameghza",
+        "Hezoua",
+        "Nefta"
+      ]
+    },
+    {
+      "gouvernorat": "Tunis",
+      "regions": [
+        "Jebel Jelloud",
+        "Carthage",
+        "La Marsa",
+        "Bab Bhar",
+        "La Goulette",
+        "Le Bardo",
+        "La Medina",
+        "El Menzah",
+        "El Omrane Superieur",
+        "Cite El Khadra",
+        "El Hrairia",
+        "El Kabbaria",
+        "Bab Souika",
+        "El Omrane",
+        "Ezzouhour (Tunis)",
+        "Sidi El Bechir",
+        "Sidi Hassine",
+        "El Kram",
+        "Essijoumi",
+        "Ettahrir",
+        "El Ouerdia"
+      ]
+    },
+    {
+      "gouvernorat": "Zaghouan",
+      "regions": [
+        "Zaghouan",
+        "Ennadhour",
+        "El Fahs",
+        "Bir Mcherga",
+        "Hammam Zriba",
+        "Saouef"
+      ]
+    }
+  ]
+}
